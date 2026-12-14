@@ -1,0 +1,17 @@
+{
+  "name": "licensewatch",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "devDependencies": {
+    "vite": "6.4.1",
+    "typescript": "5.8.3",
+    "tsx": "4.19.3",
+    "@types/node": "22.15.3"
+  }
+}
